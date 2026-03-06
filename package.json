@@ -1,0 +1,16 @@
+{
+  "name": "bizai-chat",
+  "version": "1.0.0",
+  "description": "WhatsApp style AI Business Chat - 24 Agents",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
